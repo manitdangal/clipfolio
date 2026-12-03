@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env*.local
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+/Assets/
+/source-clips/
+npm-debug.log*
+/_old-site/
+/public/assets/
+/.claude/
