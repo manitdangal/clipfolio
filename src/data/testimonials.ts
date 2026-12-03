@@ -48,7 +48,7 @@ export const testimonialsData: TestimonialItem[] = [
 
 export const resultsStripData = [
   { metric: '10.2M', label: 'First Month Reach', growth: '+850% vs baseline' },
-  { metric: '48.6M', label: 'Total Views Delivered', growth: 'Across all creator partners' },
+  { metric: '87M+', label: 'Total Views Delivered', growth: 'Across all creator partners' },
   { metric: '71.4%', label: 'Avg. Retention Rate', growth: 'Top-quartile short-form tier' },
   { metric: '24-48h', label: 'Turnaround Speed', growth: 'Raw audio to scheduled clip' }
 ];

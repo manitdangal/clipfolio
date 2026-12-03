@@ -5,7 +5,7 @@ import { CountUp, FadeUp } from './fx';
 
 // Agency-reported figures — keep these in line with your real numbers.
 const STATS = [
-  { to: 48.6, dec: 1, suf: 'M', label: 'Verified views delivered', sub: 'across creator partners' },
+  { to: 87, dec: 0, suf: 'M+', label: 'Verified views delivered', sub: 'across creator partners' },
   { to: 10.2, dec: 1, suf: 'M', label: 'Views in month one', sub: 'first 30 days of operation' },
   { to: 71.4, dec: 1, suf: '%', label: 'Average retention', sub: 'top-quartile for short-form' },
   { to: 48, dec: 0, suf: 'h', label: 'First clips live', sub: 'after your campaign is funded' },

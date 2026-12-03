@@ -11,6 +11,7 @@ import Process from '@/components/Process';
 import Pricing from '@/components/Pricing';
 import BookingSection from '@/components/BookingSection';
 import FAQ from '@/components/FAQ';
+import FounderQuote from '@/components/FounderQuote';
 import Footer from '@/components/Footer';
 
 export default function Home() {
@@ -30,6 +31,7 @@ export default function Home() {
         <Pricing />
         <BookingSection />
         <FAQ />
+        <FounderQuote />
       </main>
       <Footer />
     </>

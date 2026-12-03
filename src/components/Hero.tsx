@@ -9,8 +9,8 @@ import { Phone, Magnetic, EASE } from './fx';
 const WORDS = ['podcast', 'stream', 'brand', 'show', 'sermon', 'channel'];
 
 function LiveViews() {
-  // a ticking "views served" counter; starts at the agency-reported 48.6M and climbs
-  const [v, setV] = useState(48_612_407);
+  // a ticking "views served" counter; starts at the agency-reported 87M and climbs
+  const [v, setV] = useState(87_041_386);
   useEffect(() => {
     const t = setInterval(() => setV((x) => x + Math.floor(Math.random() * 37) + 4), 120);
     return () => clearInterval(t);
