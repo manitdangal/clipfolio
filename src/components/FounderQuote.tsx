@@ -87,12 +87,13 @@ export default function FounderQuote() {
                 </svg>
                 <div style={{ fontWeight: 700 }}>Manit</div>
                 <div className="mono" style={{ fontSize: 12, color: 'var(--text-muted)' }}>Founder, Clipfolio · 87M+ views delivered</div>
+                <a href="mailto:iam@manitdangal.com.np" className="mono" style={{ fontSize: 12, color: 'var(--accent)' }}>iam@manitdangal.com.np</a>
               </div>
             </motion.figcaption>
 
             <motion.div style={{ opacity: ctaOpacity, y: ctaY }}>
               <Magnetic>
-                <a href="#book" className="btn btn-primary" data-cursor="talk" style={{ padding: '18px 30px', fontSize: '1.05rem' }}>
+                <a href="mailto:iam@manitdangal.com.np?subject=Clipfolio%20-%20Let%27s%20talk" className="btn btn-primary" data-cursor="email" style={{ padding: '18px 30px', fontSize: '1.05rem' }}>
                   Talk to Manit directly <ArrowRight size={18} />
                 </a>
               </Magnetic>
